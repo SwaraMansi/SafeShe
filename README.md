@@ -22,13 +22,6 @@
 * 🗺️ **Interactive Heatmaps:** visualizes high-risk zones using interactive mapping libraries (`Leaflet.js`) weighted by AI/ML risk scoring.
 * 🧠 **ML-Based Risk Prioritization:** Dynamically ranks incidents into **Critical**, **High**, **Medium**, and **Low** priorities using factors like area density, unresolved duration, and category severity.
 
----
-
-| Layer | Technologies Used |
-| :--- | :--- |
-| **Frontend** | React.js, React Router, Leaflet.js, Chart.js / Recharts, Web Speech API, DeviceMotion API |
-| **Backend** | Node.js, Express.js, JWT Authentication, WebSockets |
-| **Database** | SQLite / SQL-based storage |
 
 ---
 
